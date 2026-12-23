@@ -1276,8 +1276,8 @@ html body {
   }
 
   .framer-1vviajj {
-    width: 28px !important;
-    height: 28px !important;
+    width: 44px !important;
+    height: 44px !important;
   }
 }
 
@@ -7509,6 +7509,12 @@ body {
      under it instead of leaving a new empty band. */
   .framer-hTG3P.framer-emw559 {
     padding-top: 84px !important;
+  }
+}
+
+@media (min-width: 391px) and (max-width: 1199px) {
+  .framer-hTG3P.framer-emw559 {
+    padding-top: 112px !important;
   }
 }
 

@@ -3,7 +3,6 @@ import { Link as RouterLink } from 'react-router-dom'
 import { WORKDATASECTION } from '../data/work'
 import type { WorkItem } from '../data/work'
 import ProjectCard from './ProjectCard'
-import { useChat } from './ChatContext'
 import type { FramerStyle } from './framer'
 
 const DIVIDER = '1px solid rgba(224, 224, 224, 0.63)'
@@ -13,7 +12,6 @@ function isExternal(path: string) {
 }
 
 function Projects() {
-  const { openChat } = useChat()
 
   const renderCard = (project: WorkItem, index: number) => {
     const external = isExternal(project.path)
@@ -50,27 +48,31 @@ function Projects() {
   return (
     <Box className="framer-si04yb" data-framer-name="Projects" component="section" sx={{ position: 'relative', width: '100%' }}>
 
-      {/* I Want to Chat button */}
+      {/* CTA group */}
       <div
         style={{
           display: 'flex',
+          flexDirection: 'row',
+          flexWrap: 'wrap',
           justifyContent: 'center',
           alignItems: 'center',
           position: 'relative',
           zIndex: 10,
           marginTop: '8px',
           marginBottom: '4px',
+          gap: '12px',
         }}
       >
-        <a
+        <RouterLink
           className="framer-aVBx0 framer-jlIPi framer-gFNsP framer-1ag5vbt framer-v-1ag5vbt framer-76p5jv"
           data-framer-name="Primary"
           data-highlight="true"
+          to="/projects"
           tabIndex={0}
-          onClick={openChat}
           style={{
             cursor: 'pointer',
             borderRadius: '100px',
+            textDecoration: 'none',
             boxShadow: '0.12px 0.82px 0.58px -0.29px rgba(0,124,130,0.09), 0.3px 2.11px 1.49px -0.58px rgba(0,124,130,0.09), 0.6px 4.23px 2.99px -0.88px rgba(0,124,130,0.1), 1.14px 8.01px 5.66px -1.17px rgba(0,124,130,0.1), 2.27px 15.92px 11.26px -1.46px rgba(0,124,130,0.12), 5px 35px 24.75px -1.75px rgba(0,124,130,0.16)',
           } as FramerStyle}
         >
@@ -102,7 +104,7 @@ function Projects() {
                   color: 'rgb(255, 255, 255)',
                 } as FramerStyle}
               >
-                {'I Want to Chat'}
+                {'View case studies'}
               </p>
             </div>
             <div className="framer-1ba82lb" data-framer-name="Dots" style={{ borderRadius: '100px' } as FramerStyle}>
@@ -141,7 +143,7 @@ function Projects() {
               </div>
             </div>
           </div>
-        </a>
+        </RouterLink>
       </div>
 
       <Box sx={{ width: '100%', px: { xs: '12px', lg: 0 }, boxSizing: 'border-box' }}>

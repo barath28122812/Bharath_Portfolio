@@ -97,7 +97,7 @@ function Hero() {
           {/* Subtitle Description */}
           <div className="framer-b25uum" data-framer-component-type="RichTextContainer" style={{ opacity: 1, transform: 'none' } as FramerStyle}>
             <p className="framer-text framer-styles-preset-1p119cp" data-styles-preset="y57_hPufz" dir="auto" style={{ "--framer-text-alignment": 'center' } as FramerStyle}>
-              {"From London, I design fast, user-friendly websites for founders and freelancers looking to attract dream clients."}
+              {"Based in London, I design SaaS, ERP and AI products that make complex work simple."}
             </p>
           </div>
 

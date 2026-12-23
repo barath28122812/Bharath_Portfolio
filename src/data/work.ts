@@ -14,7 +14,7 @@ export const WORKDATASECTION: WorkItem[] = [
   { image: '/assets/Eats.png', title: 'Eats', year: '2025', activeDots: 1, tags: ['SaaS'], path: '/ateats' },
   { image: '/atbooks-cover.png', title: 'AtBook', year: '2025', activeDots: 4, tags: ['ERP'], path: '/atbooks' },
   { image: '/assets/Petpedia.png', title: 'Petpedia', year: '2025', activeDots: 1, tags: ['Saas'], path: '/petpedia' },
-  { image: '/assets/beuta/cyos.png', title: 'CYSO', year: '2025', activeDots: 2, tags: ['Marketplace'], path: '/cyos' },
+  { image: '/assets/beuta/cyos.png', title: 'CYOS', year: '2025', activeDots: 2, tags: ['Marketplace'], path: '/cyos' },
   { image: '/assets/Crunch.png', title: 'Crunch', year: '2025', activeDots: 5, tags: ['Mindful Eating app'], path: '/crunch' },
   {
     image: '/assets/Beuta%201.png',
