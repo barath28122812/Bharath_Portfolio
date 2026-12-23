@@ -533,7 +533,7 @@ function Footer() {
                 </div>
                 <div className="framer-1u1w4v3" data-framer-name="Socials">
                   <div className="framer-1ydhba6-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.linkedin.com/in/bharath-anan/" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -639,7 +639,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-k0c27n-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.behance.net/bharathanand2812" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -733,7 +733,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ec97cf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.upwork.com/freelancers/~0120b4affdbbb36df1" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -815,7 +815,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ajuwqf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.figma.com/community/file/1686072251787180492" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -885,7 +885,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ajuwqf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.linkedin.com/in/bharath-anan/" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -1432,7 +1432,7 @@ function Footer() {
                 </div>
                 <div className="framer-1u1w4v3" data-framer-name="Socials">
                   <div className="framer-1ydhba6-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.linkedin.com/in/bharath-anan/" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -1538,7 +1538,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-k0c27n-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.behance.net/bharathanand2812" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -1632,7 +1632,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ec97cf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.upwork.com/freelancers/~0120b4affdbbb36df1" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -1714,7 +1714,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ajuwqf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.figma.com/community/file/1686072251787180492" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -1784,7 +1784,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ajuwqf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.linkedin.com/in/bharath-anan/" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -2331,7 +2331,7 @@ function Footer() {
                 </div>
                 <div className="framer-1u1w4v3" data-framer-name="Socials">
                   <div className="framer-1ydhba6-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.linkedin.com/in/bharath-anan/" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -2437,7 +2437,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-k0c27n-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.behance.net/bharathanand2812" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -2531,7 +2531,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ec97cf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.upwork.com/freelancers/~0120b4affdbbb36df1" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -2613,7 +2613,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ajuwqf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.figma.com/community/file/1686072251787180492" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>
@@ -2683,7 +2683,7 @@ function Footer() {
                     </a>
                   </div>
                   <div className="framer-ajuwqf-container">
-                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://base.supply/template" target="_blank" rel="noopener" tabIndex={0}>
+                    <a className="framer-LUjGG framer-6zcho9 framer-v-6zcho9 framer-m8q0v6" data-framer-name="Inactive" data-reset="button" href="https://www.linkedin.com/in/bharath-anan/" target="_blank" rel="noopener noreferrer" tabIndex={0}>
                       <div className="framer-1kbmhjr-container" data-code-component-plugin-id="84d4c1">
                         <div style={{ "position": 'relative', "width": '100%', "height": '100%', "backgroundColor": 'var(--token-20f29520-e0af-49d2-8cc2-01444e94a3fe, rgba(0, 0, 0, 0))', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "overflow": 'hidden', "cursor": 'pointer', "userSelect": 'none', "paddingTop": '0px', "paddingRight": '0px', "paddingBottom": '0px', "paddingLeft": '0px' } as FramerStyle}>
                           <div style={{ "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "gap": '0.05em', "fontFamily": '"Inter", sans-serif', "fontSize": '16px', "fontStyle": 'normal', "fontWeight": '500', "letterSpacing": '-0.02em', "lineHeight": '1.2em', "width": '100%' } as FramerStyle}>

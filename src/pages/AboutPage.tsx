@@ -205,13 +205,33 @@ function BioSection() {
 
               <Box style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end' } as FramerStyle}>
                 <Box style={{ background: '#448AF7', color: '#FFFFFF', boxShadow: '0 1px 3px rgba(0,0,0,0.08)', borderRadius: 16, borderBottomRightRadius: 4, padding: '8px 16px', maxWidth: '85%' } as FramerStyle}>
-                  <p className="chat-response-text" style={{ fontFamily: '"Inter", sans-serif', fontSize: 13, fontWeight: 500, lineHeight: 1.5, margin: 0, color: '#FFFFFF' } as FramerStyle}>
-                    {BIOSECTION.CHAT_RESPONSE_PROJECTS}{' '}
-                    <a href={BIOSECTION.BEHANCE_URL} target="_blank" rel="noopener noreferrer" style={{ color: '#FFFFFF', textDecoration: 'underline', fontWeight: 600 } as FramerStyle}>
+
+                  <div className="chat-response-text">
+                    <p style={{ fontFamily: '"Inter", sans-serif', fontSize: 13, fontWeight: 500, lineHeight: 1.5, margin: 0, color: '#FFFFFF' }}>
+                      {BIOSECTION.CHAT_RESPONSE_PROJECTS}
+                    </p>
+
+                    <a
+                      href="/projects"
+                      style={{ color: '#FFFFFF', textDecoration: 'underline', fontWeight: 600 }}
+                    >
+                      View My Projects →
+                    </a>
+
+                    <br />
+
+                    <a
+                      href={BIOSECTION.BEHANCE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: '#FFFFFF', textDecoration: 'underline', fontWeight: 600 }}
+                    >
                       Behance
                     </a>
-                  </p>
+                  </div>
+
                 </Box>
+
                 <p className="chat-timestamp" style={{ fontFamily: '"Inter", sans-serif', fontSize: 10, fontWeight: 500, color: '#FFFFFF', opacity: 0.8, margin: '4px 0 0', textAlign: 'right' } as FramerStyle}>
                   {BIOSECTION.READ}
                 </p>
@@ -339,16 +359,16 @@ function GoodAtSection() {
         <Box style={{ ...contentPad, marginTop: 40 } as FramerStyle}>
           <Box className="goodat-grid">
             {ABOUT_GOOD_AT.SKILLS.map(skill => (
-            <Box key={skill.id} className="goodat-card">
-              <span className="goodat-id">{skill.id}</span>
-              <h3 className="goodat-title" style={{ fontFamily: '"Inter", sans-serif', fontSize: 30, fontWeight: 600, color: '#000', margin: '20px 0 14px', lineHeight: 1.15, letterSpacing: '-0.01em' } as FramerStyle}>
-                {skill.title}
-              </h3>
-              <p style={{ fontFamily: '"Inter", sans-serif', fontSize: 16, lineHeight: 1.75, letterSpacing: '0.01em', color: '#4C4C4C', margin: 0, overflowWrap: 'break-word', hyphens: 'auto' } as FramerStyle}>
-                {skill.description}
-              </p>
-            </Box>
-          ))}
+              <Box key={skill.id} className="goodat-card">
+                <span className="goodat-id">{skill.id}</span>
+                <h3 className="goodat-title" style={{ fontFamily: '"Inter", sans-serif', fontSize: 30, fontWeight: 600, color: '#000', margin: '20px 0 14px', lineHeight: 1.15, letterSpacing: '-0.01em' } as FramerStyle}>
+                  {skill.title}
+                </h3>
+                <p style={{ fontFamily: '"Inter", sans-serif', fontSize: 16, lineHeight: 1.75, letterSpacing: '0.01em', color: '#4C4C4C', margin: 0, overflowWrap: 'break-word', hyphens: 'auto' } as FramerStyle}>
+                  {skill.description}
+                </p>
+              </Box>
+            ))}
           </Box>
         </Box>
       </Box>

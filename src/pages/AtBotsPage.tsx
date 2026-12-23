@@ -714,9 +714,6 @@ function AtBotsPage() {
                   <div key={i} className="ab-impact-item"><span className="ab-impact-check">✓</span><span>{item}</span></div>
                 ))}
               </div>
-              <div className="ab-quote" style={{ marginTop: 24 }}>
-                <p>Add validated product metrics here once available rather than inventing percentage improvements.</p>
-              </div>
             </Box>
           </Box>
         </Box>

@@ -295,7 +295,7 @@ function ProcessWaveSection() {
               <Label text="Process" />
             </Box>
             <p className="pw-body">
-              Began with empathising with salon staff and clients to understand their needs. We then defined the core problems, ideated creative solutions, and rapidly prototyped and tested iterations to ensure usability and effectiveness.
+              The project focused on understanding the challenges faced by ship crews during navigation. The design approach aimed to simplify navigation-related interactions, improve information accessibility, and create a more intuitive user experience for maritime operations.
             </p>
           </div>
 

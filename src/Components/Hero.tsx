@@ -55,7 +55,6 @@ function Hero() {
               </div>
             </div>
 
-            {/* Center Avatar / Video */}
             <div className="framer-11gubp3" data-framer-name="Image">
               <div className="ssr-variant">
                 <div className="framer-16xpnlx-container">

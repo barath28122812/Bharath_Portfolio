@@ -321,7 +321,7 @@ function About() {
               <div className="framer-vydmt framer-jlIPi framer-kn771y framer-v-kn771y" data-border="true" data-framer-name="Without corner" style={{ "--1fmlk4z": '64px 24px 64px 24px', "--border-bottom-width": '1px', "--border-color": 'var(--token-5d23e02d-37c1-4334-b3aa-070b54ae1264, rgba(224, 224, 224, 0.63))', "--border-left-width": '1px', "--border-right-width": '1px', "--border-style": 'solid', "--border-top-width": '0px', "width": '100%' } as FramerStyle}>
                 <div className="framer-1rtddwc-container" data-code-component-plugin-id="84d4c1">
                   <div style={{ "position": 'relative', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "width": '100%', "minWidth": '100%' } as FramerStyle}>
-                    <span style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '35px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}><CountUp target={101} suffix="%" /></span>
+                    <span aria-hidden="true" style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '35px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}>{"\u00A0"}</span>
                   </div>
                 </div>
                 <p className="framer-text framer-styles-preset-1p119cp" data-styles-preset="y57_hPufz" dir="auto">{"Client Retention Rate"}</p>
@@ -341,7 +341,7 @@ function About() {
               <div className="framer-vydmt framer-jlIPi framer-kn771y framer-v-kn771y" data-border="true" data-framer-name="Without corner" style={{ "--1fmlk4z": '24px 16px 24px 16px', "--border-bottom-width": '1px', "--border-color": 'var(--token-5d23e02d-37c1-4334-b3aa-070b54ae1264, rgba(224, 224, 224, 0.63))', "--border-left-width": '1px', "--border-right-width": '1px', "--border-style": 'solid', "--border-top-width": '0px', "width": '100%' } as FramerStyle}>
                 <div className="framer-1rtddwc-container" data-code-component-plugin-id="84d4c1">
                   <div style={{ "position": 'relative', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "width": '100%', "minWidth": '100%' } as FramerStyle}>
-                    <span style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '35px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}><CountUp target={101} suffix="%" /></span>
+                    <span aria-hidden="true" style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '35px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}>{"\u00A0"}</span>
                   </div>
                 </div>
                 <p className="framer-text framer-styles-preset-1p119cp" data-styles-preset="y57_hPufz" dir="auto">{"Client Retention Rate"}</p>
@@ -358,7 +358,7 @@ function About() {
               <div className="framer-vydmt framer-jlIPi framer-kn771y framer-v-bjmu9" data-border="true" data-framer-name="Mobile" style={{ "--1fmlk4z": '24px 16px 24px 16px', "--border-bottom-width": '1px', "--border-color": 'var(--token-5d23e02d-37c1-4334-b3aa-070b54ae1264, rgba(224, 224, 224, 0.63))', "--border-left-width": '1px', "--border-right-width": '1px', "--border-style": 'solid', "--border-top-width": '1px', "width": '100%' } as FramerStyle}>
                 <div className="framer-1rtddwc-container" data-code-component-plugin-id="84d4c1">
                   <div style={{ "position": 'relative', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "width": '100%', "minWidth": '100%' } as FramerStyle}>
-                    <span style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '25px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}><CountUp target={101} suffix="%" /></span>
+                    <span aria-hidden="true" style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '25px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}>{"\u00A0"}</span>
                   </div>
                 </div>
                 <p className="framer-text framer-styles-preset-1p119cp" data-styles-preset="y57_hPufz" dir="auto">{"Client Retention Rate"}</p>
@@ -424,7 +424,7 @@ function About() {
           <div className="framer-vydmt framer-jlIPi framer-kn771y framer-v-kn771y" data-border="true" data-framer-name="Without corner" style={{ "--1fmlk4z": '64px 24px 64px 24px', "--border-bottom-width": '1px', "--border-color": 'var(--token-5d23e02d-37c1-4334-b3aa-070b54ae1264, rgba(224, 224, 224, 0.63))', "--border-left-width": '1px', "--border-right-width": '1px', "--border-style": 'solid', "--border-top-width": '0px', "width": '100%' } as FramerStyle}>
             <div className="framer-1rtddwc-container" data-code-component-plugin-id="84d4c1">
               <div style={{ "position": 'relative', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "width": '100%', "minWidth": '100%' } as FramerStyle}>
-                <span style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '35px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}><CountUp target={101} suffix="%" /></span>
+                <span aria-hidden="true" style={{ "display": 'block', "textAlign": 'center', "color": 'var(--token-e354a3cd-fc10-4572-8441-4fe955f17d9e, rgb(0, 0, 0))', "width": '100%', "fontFamily": '"Inter", sans-serif', "fontSize": '35px', "fontStyle": 'normal', "fontWeight": '600', "letterSpacing": '0em', "lineHeight": '1.1em' } as FramerStyle}>{"\u00A0"}</span>
               </div>
             </div>
             <p className="framer-text framer-styles-preset-1p119cp" data-styles-preset="y57_hPufz" dir="auto">{"Client Retention Rate"}</p>
